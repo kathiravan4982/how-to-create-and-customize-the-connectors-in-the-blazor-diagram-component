@@ -14,7 +14,7 @@ This sample demonstrates how to create and customize connectors in the Syncfusio
 
 ## Prerequisites
 Ensure the following requirements are met before running this project:
-- Visual Studio 2022
+- Visual Studio 2022 or Visual Studio Code
 - [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
 
 ## Installation
@@ -36,6 +36,31 @@ git clone https://github.com/SyncfusionExamples/how-to-create-and-customize-the-
 4. Build the project.
 5. Run the application using `Ctrl+F5`.
 6. Open the application URL displayed by Visual Studio after launch.
+7. Verify that the diagram with the connector is displayed, and use the **Draw a Connector** and **Edit Connector** buttons to create and customize connectors.
+
+**Visual Studio Code**
+
+1. Open the cloned repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the project directory:
+
+```bash
+cd how-to-create-and-customize-the-connectors-in-the-blazor-diagram-component
+```
+
+4. Restore the NuGet packages:
+
+```bash
+dotnet restore
+```
+
+5. Run the project:
+
+```bash
+dotnet run
+```
+
+6. Open the local URL displayed in the terminal after the application starts.
 7. Verify that the diagram with the connector is displayed, and use the **Draw a Connector** and **Edit Connector** buttons to create and customize connectors.
 
 ## Support and Feedback
