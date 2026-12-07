@@ -120,12 +120,11 @@
         //    };
         //ConnectorCollection.Add(connector2);
     }
-    private void EditConnector()
+    private async Task EditConnector()
     {
-        Diagram.BeginUpdate();
         Diagram.Connectors[0].Style = new ShapeStyle { StrokeColor = "red", StrokeWidth = 2 };
         Diagram.Connectors[0].Type = ConnectorSegmentType.Bezier;
-        Diagram.EndUpdate();
+        await Diagram.EndUpdateAsync();
        // Diagram.Connectors.Remove(ConnectorCollection[0]);
 
     }
