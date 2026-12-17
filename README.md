@@ -1,7 +1,7 @@
 # How to Create and Customize the Connectors in the Blazor Diagram Component
 
 ## Project Overview
-This sample demonstrates how to create and customize connectors in the Syncfusion [Blazor Diagram](https://www.syncfusion.com/blazor-components/blazor-diagram) component. The application connects two nodes with a connector, draws a new connector at runtime using the drawing tool, and customizes the segment type, style and decorator shape of an existing connector.
+This sample demonstrates how to create and customize connectors in the Syncfusion [Blazor Diagram](https://www.syncfusion.com/diagram-sdk/blazor-diagram) component. The application connects two nodes with a connector, draws a new connector at runtime using the drawing tool, and customizes the segment type, style and decorator shape of an existing connector.
 
 ## Features
 - Uses the Syncfusion Blazor `SfDiagramComponent` to display nodes and connectors.
